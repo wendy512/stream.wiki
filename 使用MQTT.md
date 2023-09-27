@@ -4,12 +4,12 @@
     <dependency>
         <groupId>io.github</groupId>
         <artifactId>stream-core</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
     </dependency>
     <dependency>
         <groupId>io.github</groupId>
         <artifactId>stream-mqtt</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
     </dependency>
 </dependencys>
 ```
