@@ -2,12 +2,12 @@
 ```xml
 <dependencys>
     <dependency>
-        <groupId>io.github</groupId>
+        <groupId>io.github.wendy512</groupId>
         <artifactId>stream-core</artifactId>
         <version>1.0.1</version>
     </dependency>
     <dependency>
-        <groupId>io.github</groupId>
+        <groupId>io.github.wendy512</groupId>
         <artifactId>stream-kafka</artifactId>
         <version>1.0.1</version>
     </dependency>
